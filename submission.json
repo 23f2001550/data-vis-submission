@@ -1,0 +1,8 @@
+{
+  "prompt": "A hyper-realistic abstract wide-format artwork. A tiny sliver on the left edge is overflowing with impossibly intricate, luminous, glowing textures of life—fragile iridescent membranes and golden veins. This beautiful density is brutally sheared off, giving way to an overwhelming, crushing expanse of dead, flat, concrete-grey dust that fills 90 percent of the image. The composition evokes a profound sense of sudden, irreversible loss and suffocating silence. No text, no charts, no globes. A powerful visual metaphor for mass extinction.",
+  "model": "Imagen 3 (via Antigravity AI)",
+  "dataset_name": "More than 75 percent decline over 27 years in total flying insect biomass in protected areas (Hallmann et al. 2017)",
+  "dataset_url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0185809",
+  "insight": "Over the past three decades, the vibrant, teeming foundation of our ecosystem has vanished almost entirely, leaving behind an overwhelming, stark emptiness.",
+  "publish_email": true
+}
